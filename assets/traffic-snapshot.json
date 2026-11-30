@@ -2,7 +2,7 @@
   "version": 1,
   "login": "siruimei07",
   "sourceRevision": "366f8b9dfe3a59656c67d5dcad9950f59c9bc96d",
-  "capturedAt": "2026-11-29T18:44:01.301Z",
+  "capturedAt": "2026-11-30T23:26:21.887Z",
   "repositories": [
     {
       "name": "rea",
@@ -94,11 +94,6 @@
         "uniques": 0,
         "views": [
           {
-            "timestamp": "2026-11-15T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
             "timestamp": "2026-11-16T00:00:00Z",
             "count": 0,
             "uniques": 0
@@ -160,6 +155,11 @@
           },
           {
             "timestamp": "2026-11-28T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-11-29T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
@@ -175,11 +175,6 @@
         "uniques": 0,
         "views": [
           {
-            "timestamp": "2026-11-15T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
             "timestamp": "2026-11-16T00:00:00Z",
             "count": 0,
             "uniques": 0
@@ -243,6 +238,11 @@
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-11-29T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       }
@@ -255,11 +255,6 @@
         "count": 10,
         "uniques": 3,
         "views": [
-          {
-            "timestamp": "2026-11-15T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-11-16T00:00:00Z",
             "count": 0,
@@ -324,6 +319,11 @@
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 2,
             "uniques": 2
+          },
+          {
+            "timestamp": "2026-11-29T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       }
@@ -336,11 +336,6 @@
         "count": 30,
         "uniques": 2,
         "views": [
-          {
-            "timestamp": "2026-11-15T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-11-16T00:00:00Z",
             "count": 0,
@@ -405,6 +400,11 @@
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 29,
             "uniques": 1
+          },
+          {
+            "timestamp": "2026-11-29T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       }
