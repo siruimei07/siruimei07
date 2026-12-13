@@ -2,7 +2,7 @@
   "version": 1,
   "login": "siruimei07",
   "sourceRevision": "366f8b9dfe3a59656c67d5dcad9950f59c9bc96d",
-  "capturedAt": "2026-12-12T03:24:09.264Z",
+  "capturedAt": "2026-12-13T02:02:35.269Z",
   "repositories": [
     {
       "name": "rea",
@@ -12,16 +12,6 @@
         "count": 0,
         "uniques": 0,
         "views": [
-          {
-            "timestamp": "2026-11-26T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-27T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 0,
@@ -79,6 +69,16 @@
           },
           {
             "timestamp": "2026-12-09T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-10T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-11T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
@@ -94,16 +94,6 @@
         "uniques": 0,
         "views": [
           {
-            "timestamp": "2026-11-26T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-27T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 0,
             "uniques": 0
@@ -160,6 +150,16 @@
           },
           {
             "timestamp": "2026-12-09T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-10T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-11T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
@@ -175,16 +175,6 @@
         "uniques": 0,
         "views": [
           {
-            "timestamp": "2026-11-26T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-27T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 0,
             "uniques": 0
@@ -243,6 +233,16 @@
             "timestamp": "2026-12-09T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-10T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-11T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       }
@@ -255,16 +255,6 @@
         "count": 11,
         "uniques": 4,
         "views": [
-          {
-            "timestamp": "2026-11-26T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-27T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 2,
@@ -324,6 +314,16 @@
             "timestamp": "2026-12-09T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-10T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-11T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       }
@@ -333,19 +333,9 @@
       "fullName": "siruimei07/UofT-Courses-Programs",
       "public": true,
       "traffic": {
-        "count": 32,
-        "uniques": 2,
+        "count": 33,
+        "uniques": 3,
         "views": [
-          {
-            "timestamp": "2026-11-26T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-27T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 29,
@@ -405,6 +395,16 @@
             "timestamp": "2026-12-09T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-10T00:00:00Z",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "timestamp": "2026-12-11T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       }
@@ -417,16 +417,6 @@
         "count": 0,
         "uniques": 0,
         "views": [
-          {
-            "timestamp": "2026-11-26T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-27T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-11-28T00:00:00Z",
             "count": 0,
@@ -484,6 +474,16 @@
           },
           {
             "timestamp": "2026-12-09T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-10T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-11T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
