@@ -1721,65 +1721,65 @@ h3.field::before{content:"";flex:none;width:6px;height:6px;margin-right:8px;back
   <h2 class="field rl-head"><span class="tag">Repository traffic</span><small class="zh">仓库访问</small><span class="readout">CAPTURED 2026-12-16</span></h2>
 
     <div class="t-total"><b>14</b><small>PAGE VIEWS</small></div>
-    <div class="t-sub"><span>Daily reported views · UTC</span><span>Nov 30, 2026 – Dec 13, 2026</span></div>
+    <div class="t-sub"><span>Daily reported views · UTC</span><span>Dec 2, 2026 – Dec 15, 2026</span></div>
     <svg class="t-chart" xmlns="http://www.w3.org/2000/svg" width="460" height="112" viewBox="0 0 460 112" role="img" aria-label="Daily repository page views">
       <line class="grid" x1="0" x2="460" y1="55" y2="55"></line><line class="grid" x1="0" x2="460" y1="18" y2="18"></line>
 
+        <rect class="bar" x="3.5" y="67.83333333333333" width="25.857142857142854" height="24.166666666666668"><title>2026-12-02: 3 views</title></rect>
 
-
-        <text x="16.428571428571427" y="106" text-anchor="middle">30</text>
-
-
-
-        <text x="49.28571428571428" y="106" text-anchor="middle">01</text>
-
-        <rect class="bar" x="69.21428571428571" y="67.83333333333333" width="25.857142857142854" height="24.166666666666668"><title>2026-12-02: 3 views</title></rect>
-
-        <text x="82.14285714285714" y="106" text-anchor="middle">02</text>
+        <text x="16.428571428571427" y="106" text-anchor="middle">02</text>
 
 
 
-        <text x="114.99999999999999" y="106" text-anchor="middle">03</text>
+        <text x="49.28571428571428" y="106" text-anchor="middle">03</text>
 
 
 
-        <text x="147.85714285714283" y="106" text-anchor="middle">04</text>
+        <text x="82.14285714285714" y="106" text-anchor="middle">04</text>
 
-        <rect class="bar is-best" x="167.78571428571428" y="18.5" width="25.857142857142854" height="73.5"><title>2026-12-05: 9 views</title></rect>
-        <text class="peak" x="180.7142857142857" y="13" text-anchor="middle">9</text>
-        <text x="180.7142857142857" y="106" text-anchor="middle">05</text>
-
-
-
-        <text x="213.57142857142853" y="106" text-anchor="middle">06</text>
+        <rect class="bar is-best" x="102.07142857142856" y="18.5" width="25.857142857142854" height="73.5"><title>2026-12-05: 9 views</title></rect>
+        <text class="peak" x="114.99999999999999" y="13" text-anchor="middle">9</text>
+        <text x="114.99999999999999" y="106" text-anchor="middle">05</text>
 
 
 
-        <text x="246.4285714285714" y="106" text-anchor="middle">07</text>
+        <text x="147.85714285714283" y="106" text-anchor="middle">06</text>
 
 
 
-        <text x="279.2857142857143" y="106" text-anchor="middle">08</text>
+        <text x="180.7142857142857" y="106" text-anchor="middle">07</text>
 
 
 
-        <text x="312.1428571428571" y="106" text-anchor="middle">09</text>
-
-        <rect class="bar" x="332.07142857142856" y="84.27777777777777" width="25.857142857142854" height="7.722222222222221"><title>2026-12-10: 1 views</title></rect>
-
-        <text x="345" y="106" text-anchor="middle">10</text>
+        <text x="213.57142857142853" y="106" text-anchor="middle">08</text>
 
 
 
-        <text x="377.85714285714283" y="106" text-anchor="middle">11</text>
+        <text x="246.4285714285714" y="106" text-anchor="middle">09</text>
 
-        <rect class="bar" x="397.7857142857142" y="84.27777777777777" width="25.857142857142854" height="7.722222222222221"><title>2026-12-12: 1 views</title></rect>
+        <rect class="bar" x="266.35714285714283" y="84.27777777777777" width="25.857142857142854" height="7.722222222222221"><title>2026-12-10: 1 views</title></rect>
 
-        <text x="410.71428571428567" y="106" text-anchor="middle">12</text>
+        <text x="279.2857142857143" y="106" text-anchor="middle">10</text>
 
 
 
-        <text x="443.57142857142856" y="106" text-anchor="middle">13</text>
+        <text x="312.1428571428571" y="106" text-anchor="middle">11</text>
+
+        <rect class="bar" x="332.07142857142856" y="84.27777777777777" width="25.857142857142854" height="7.722222222222221"><title>2026-12-12: 1 views</title></rect>
+
+        <text x="345" y="106" text-anchor="middle">12</text>
+
+
+
+        <text x="377.85714285714283" y="106" text-anchor="middle">13</text>
+
+
+
+        <text x="410.71428571428567" y="106" text-anchor="middle">14</text>
+
+
+
+        <text x="443.57142857142856" y="106" text-anchor="middle">15</text>
 
       <line class="base" x1="0" x2="460" y1="92.5" y2="92.5"></line>
     </svg>

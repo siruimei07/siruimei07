@@ -48,7 +48,7 @@
     <img src="./assets/metrics/activity-light.c6675b0e0036e462.svg" width="49%" align="top" alt="Recent public events: up to five GitHub activities from the last 30 days, with Toronto timestamps." />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics/traffic-dark.b8db79e42c133442.svg" />
-    <img src="./assets/metrics/traffic-light.2bb5753964efd46f.svg" width="49%" align="top" alt="Public repositories traffic: page views from dated repository snapshots, with a daily breakdown." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics/traffic-dark.9042031f36d38f52.svg" />
+    <img src="./assets/metrics/traffic-light.f64175085f514dfa.svg" width="49%" align="top" alt="Public repositories traffic: page views from dated repository snapshots, with a daily breakdown." />
   </picture>
 </p>
