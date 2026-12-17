@@ -2,12 +2,12 @@
   "version": 1,
   "assets": {
     "isocalendar-light.svg": {
-      "current": "isocalendar-light.98edd756a6f7cfa1.svg",
-      "previous": "isocalendar-light.f7399f7924ad3841.svg"
+      "current": "isocalendar-light.3f0c7fe9370b98ec.svg",
+      "previous": "isocalendar-light.98edd756a6f7cfa1.svg"
     },
     "isocalendar-dark.svg": {
-      "current": "isocalendar-dark.d3dba0656ee46b00.svg",
-      "previous": "isocalendar-dark.77f0f452df7150e6.svg"
+      "current": "isocalendar-dark.ced65491126a2f85.svg",
+      "previous": "isocalendar-dark.d3dba0656ee46b00.svg"
     },
     "languages-card-light.svg": {
       "current": "languages-card-light.13c11042fa8f918f.svg",
@@ -18,20 +18,20 @@
       "previous": "languages-card-dark.559c17c390dc418f.svg"
     },
     "activity-light.svg": {
-      "current": "activity-light.c6675b0e0036e462.svg",
-      "previous": "activity-light.b8be268333e4d7bf.svg"
+      "current": "activity-light.1d45b22b3966e1c6.svg",
+      "previous": "activity-light.c6675b0e0036e462.svg"
     },
     "activity-dark.svg": {
-      "current": "activity-dark.ce674a416e74e5b2.svg",
-      "previous": "activity-dark.5b1e4a24e91fbba0.svg"
+      "current": "activity-dark.05e0bdd0fc5aa3c5.svg",
+      "previous": "activity-dark.ce674a416e74e5b2.svg"
     },
     "traffic-light.svg": {
-      "current": "traffic-light.f64175085f514dfa.svg",
-      "previous": "traffic-light.2bb5753964efd46f.svg"
+      "current": "traffic-light.f59c6d7d951524d2.svg",
+      "previous": "traffic-light.f64175085f514dfa.svg"
     },
     "traffic-dark.svg": {
-      "current": "traffic-dark.9042031f36d38f52.svg",
-      "previous": "traffic-dark.b8db79e42c133442.svg"
+      "current": "traffic-dark.7353e45073a16bbf.svg",
+      "previous": "traffic-dark.9042031f36d38f52.svg"
     }
   }
 }
