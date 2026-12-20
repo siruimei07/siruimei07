@@ -1718,80 +1718,84 @@ h3.field::before{content:"";flex:none;width:6px;height:6px;margin-right:8px;back
 
 
 <section class="traffic-card">
-  <h2 class="field rl-head"><span class="tag">Repository traffic</span><small class="zh">仓库访问</small><span class="readout">CAPTURED 2026-12-19</span></h2>
+  <h2 class="field rl-head"><span class="tag">Repository traffic</span><small class="zh">仓库访问</small><span class="readout">CAPTURED 2026-12-20</span></h2>
 
-    <div class="t-total"><b>14</b><small>PAGE VIEWS</small></div>
-    <div class="t-sub"><span>Daily reported views · UTC</span><span>Dec 2, 2026 – Dec 18, 2026</span></div>
+    <div class="t-total"><b>5</b><small>PAGE VIEWS</small></div>
+    <div class="t-sub"><span>Daily reported views · UTC</span><span>Dec 2, 2026 – Dec 19, 2026</span></div>
     <svg class="t-chart" xmlns="http://www.w3.org/2000/svg" width="460" height="112" viewBox="0 0 460 112" role="img" aria-label="Daily repository page views">
       <line class="grid" x1="0" x2="460" y1="55" y2="55"></line><line class="grid" x1="0" x2="460" y1="18" y2="18"></line>
 
 
 
-        <text x="13.529411764705882" y="106" text-anchor="middle">02</text>
+        <text x="12.777777777777779" y="106" text-anchor="middle">02</text>
 
 
 
-        <text x="40.588235294117645" y="106" text-anchor="middle">03</text>
+        <text x="38.333333333333336" y="106" text-anchor="middle">03</text>
 
 
 
-        <text x="67.6470588235294" y="106" text-anchor="middle">04</text>
-
-        <rect class="bar is-best" x="84.67647058823529" y="18.5" width="20.058823529411764" height="73.5"><title>2026-12-05: 9 views</title></rect>
-        <text class="peak" x="94.70588235294117" y="13" text-anchor="middle">9</text>
-        <text x="94.70588235294117" y="106" text-anchor="middle">05</text>
+        <text x="63.88888888888889" y="106" text-anchor="middle">04</text>
 
 
 
-        <text x="121.76470588235294" y="106" text-anchor="middle">06</text>
+        <text x="89.44444444444446" y="106" text-anchor="middle">05</text>
 
 
 
-        <text x="148.8235294117647" y="106" text-anchor="middle">07</text>
+        <text x="115" y="106" text-anchor="middle">06</text>
 
 
 
-        <text x="175.88235294117646" y="106" text-anchor="middle">08</text>
+        <text x="140.55555555555554" y="106" text-anchor="middle">07</text>
 
 
 
-        <text x="202.94117647058823" y="106" text-anchor="middle">09</text>
-
-        <rect class="bar" x="219.97058823529412" y="84.27777777777777" width="20.058823529411764" height="7.722222222222221"><title>2026-12-10: 1 views</title></rect>
-
-        <text x="230" y="106" text-anchor="middle">10</text>
+        <text x="166.11111111111111" y="106" text-anchor="middle">08</text>
 
 
 
-        <text x="257.05882352941177" y="106" text-anchor="middle">11</text>
+        <text x="191.66666666666669" y="106" text-anchor="middle">09</text>
 
-        <rect class="bar" x="274.0882352941176" y="84.27777777777777" width="20.058823529411764" height="7.722222222222221"><title>2026-12-12: 1 views</title></rect>
+        <rect class="bar" x="207.94444444444446" y="55.5" width="18.555555555555557" height="36.5"><title>2026-12-10: 1 views</title></rect>
 
-        <text x="284.1176470588235" y="106" text-anchor="middle">12</text>
-
-
-
-        <text x="311.17647058823525" y="106" text-anchor="middle">13</text>
+        <text x="217.22222222222223" y="106" text-anchor="middle">10</text>
 
 
 
-        <text x="338.235294117647" y="106" text-anchor="middle">14</text>
+        <text x="242.77777777777777" y="106" text-anchor="middle">11</text>
+
+        <rect class="bar" x="259.05555555555554" y="55.5" width="18.555555555555557" height="36.5"><title>2026-12-12: 1 views</title></rect>
+
+        <text x="268.3333333333333" y="106" text-anchor="middle">12</text>
 
 
 
-        <text x="365.2941176470588" y="106" text-anchor="middle">15</text>
-
-        <rect class="bar" x="382.3235294117647" y="76.05555555555556" width="20.058823529411764" height="15.944444444444443"><title>2026-12-16: 2 views</title></rect>
-
-        <text x="392.35294117647055" y="106" text-anchor="middle">16</text>
-
-        <rect class="bar" x="409.38235294117646" y="84.27777777777777" width="20.058823529411764" height="7.722222222222221"><title>2026-12-17: 1 views</title></rect>
-
-        <text x="419.4117647058823" y="106" text-anchor="middle">17</text>
+        <text x="293.8888888888889" y="106" text-anchor="middle">13</text>
 
 
 
-        <text x="446.4705882352941" y="106" text-anchor="middle">18</text>
+        <text x="319.44444444444446" y="106" text-anchor="middle">14</text>
+
+
+
+        <text x="345" y="106" text-anchor="middle">15</text>
+
+        <rect class="bar is-best" x="361.2777777777778" y="18.5" width="18.555555555555557" height="73.5"><title>2026-12-16: 2 views</title></rect>
+        <text class="peak" x="370.5555555555556" y="13" text-anchor="middle">2</text>
+        <text x="370.5555555555556" y="106" text-anchor="middle">16</text>
+
+        <rect class="bar" x="386.83333333333337" y="55.5" width="18.555555555555557" height="36.5"><title>2026-12-17: 1 views</title></rect>
+
+        <text x="396.11111111111114" y="106" text-anchor="middle">17</text>
+
+
+
+        <text x="421.6666666666667" y="106" text-anchor="middle">18</text>
+
+
+
+        <text x="447.22222222222223" y="106" text-anchor="middle">19</text>
 
       <line class="base" x1="0" x2="460" y1="92.5" y2="92.5"></line>
     </svg>
@@ -1799,18 +1803,18 @@ h3.field::before{content:"";flex:none;width:6px;height:6px;margin-right:8px;back
     <ul class="t-repos">
 
         <li class="is-hi" style="--v:1.000">
-          <span>GUI-for-RePKG</span><b>10</b><i></i>
-          <small>Dec 5, 2026 – Dec 18, 2026</small>
+          <span>UofT-Courses-Programs</span><b>3</b><i></i>
+          <small>Dec 6, 2026 – Dec 19, 2026</small>
         </li>
 
-        <li class="" style="--v:0.400">
-          <span>UofT-Courses-Programs</span><b>4</b><i></i>
-          <small>Dec 5, 2026 – Dec 18, 2026</small>
+        <li class="" style="--v:0.667">
+          <span>GUI-for-RePKG</span><b>2</b><i></i>
+          <small>Dec 6, 2026 – Dec 19, 2026</small>
         </li>
 
         <li class="" style="--v:0.000">
           <span>Folio</span><b>0</b><i></i>
-          <small>Dec 5, 2026 – Dec 18, 2026</small>
+          <small>Dec 6, 2026 – Dec 19, 2026</small>
         </li>
 
         <li class="" style="--v:0.000">
@@ -1820,7 +1824,7 @@ h3.field::before{content:"";flex:none;width:6px;height:6px;margin-right:8px;back
 
         <li class="" style="--v:0.000">
           <span>siruimei07.github.io</span><b>0</b><i></i>
-          <small>Dec 5, 2026 – Dec 18, 2026</small>
+          <small>Dec 6, 2026 – Dec 19, 2026</small>
         </li>
 
         <li class="" style="--v:0.000">
