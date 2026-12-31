@@ -2,7 +2,7 @@
   "version": 1,
   "login": "siruimei07",
   "sourceRevision": "366f8b9dfe3a59656c67d5dcad9950f59c9bc96d",
-  "capturedAt": "2026-12-30T21:23:28.641Z",
+  "capturedAt": "2026-12-31T17:55:45.022Z",
   "repositories": [
     {
       "name": "rea",
@@ -12,11 +12,6 @@
         "count": 0,
         "uniques": 0,
         "views": [
-          {
-            "timestamp": "2026-12-16T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-12-17T00:00:00Z",
             "count": 0,
@@ -79,6 +74,11 @@
           },
           {
             "timestamp": "2026-12-29T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-30T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
@@ -94,11 +94,6 @@
         "uniques": 2,
         "views": [
           {
-            "timestamp": "2026-12-16T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
             "timestamp": "2026-12-17T00:00:00Z",
             "count": 0,
             "uniques": 0
@@ -162,6 +157,11 @@
             "timestamp": "2026-12-29T00:00:00Z",
             "count": 2,
             "uniques": 1
+          },
+          {
+            "timestamp": "2026-12-30T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       }
@@ -171,14 +171,9 @@
       "fullName": "siruimei07/Folio",
       "public": true,
       "traffic": {
-        "count": 0,
-        "uniques": 0,
+        "count": 1,
+        "uniques": 1,
         "views": [
-          {
-            "timestamp": "2026-12-16T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-12-17T00:00:00Z",
             "count": 0,
@@ -243,6 +238,11 @@
             "timestamp": "2026-12-29T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-30T00:00:00Z",
+            "count": 1,
+            "uniques": 1
           }
         ]
       }
@@ -252,14 +252,9 @@
       "fullName": "siruimei07/GUI-for-RePKG",
       "public": true,
       "traffic": {
-        "count": 2,
-        "uniques": 2,
+        "count": 1,
+        "uniques": 1,
         "views": [
-          {
-            "timestamp": "2026-12-16T00:00:00Z",
-            "count": 1,
-            "uniques": 1
-          },
           {
             "timestamp": "2026-12-17T00:00:00Z",
             "count": 1,
@@ -322,6 +317,11 @@
           },
           {
             "timestamp": "2026-12-29T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-30T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
@@ -333,14 +333,9 @@
       "fullName": "siruimei07/UofT-Courses-Programs",
       "public": true,
       "traffic": {
-        "count": 3,
-        "uniques": 3,
+        "count": 2,
+        "uniques": 2,
         "views": [
-          {
-            "timestamp": "2026-12-16T00:00:00Z",
-            "count": 1,
-            "uniques": 1
-          },
           {
             "timestamp": "2026-12-17T00:00:00Z",
             "count": 0,
@@ -403,6 +398,11 @@
           },
           {
             "timestamp": "2026-12-29T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-30T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
@@ -418,11 +418,6 @@
         "uniques": 0,
         "views": [
           {
-            "timestamp": "2026-12-16T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
             "timestamp": "2026-12-17T00:00:00Z",
             "count": 0,
             "uniques": 0
@@ -484,6 +479,11 @@
           },
           {
             "timestamp": "2026-12-29T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-30T00:00:00Z",
             "count": 0,
             "uniques": 0
           }
